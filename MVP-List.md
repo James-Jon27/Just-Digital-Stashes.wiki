@@ -26,7 +26,7 @@ DJS (Digital Journey Studio) is a dynamic social media platform designed to insp
 - Users should be able to see all Pins they favorited
 - Users should be able to favorite and unfavorite pins
 
-# Bonus
+# Bonus Features
 ## 6. Labels
 - Users should be able to view labels on pins
 - Users should be able to add, update, and delete labels to their Pins
