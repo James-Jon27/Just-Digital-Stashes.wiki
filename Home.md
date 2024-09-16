@@ -1,1 +1,1 @@
-Welcome to the Python-Group-Project wiki!
+# Welcome to the Digital Journey Studio wiki!
