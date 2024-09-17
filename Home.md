@@ -1,4 +1,4 @@
-# Welcome to the Digital Journey Studio wiki!
+# Welcome to the Just Digital Stashes wiki!
 
 ## [MVP-List](https://github.com/James-Jon27/DJS/wiki/MVP-List)
 List of features needed for the minimum viable product, MVP
