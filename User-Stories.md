@@ -2,9 +2,9 @@
 # User Auth 
 ## Sign Up
 - As an unregistered user, I want to create an account using the website’s sign-up form
--- When I’m on the sign up page:
---- As an unregistered user, I want to create an account using the website’s sign-up form
---- In the sign-up form, I want to enter username, email, password, first name, last name
+- - When I’m on the sign up page:
+- - - As an unregistered user, I want to create an account using the website’s sign-up form
+- - - In the sign-up form, I want to enter username, email, password, first name, last name
 ---- After submitting the form I should be redirected to the homepage so that I can begin using the website
 If I enter invalid data on the sign up form:
 The website should tell me what data is invalid
