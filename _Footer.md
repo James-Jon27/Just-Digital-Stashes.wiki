@@ -1,1 +1,0 @@
-# Check out the original site at [Pinterest](https://www.pinterest.com/)
