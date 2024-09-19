@@ -13,7 +13,7 @@
 | :---:       |    :----:   |         :---: |
 |id|int|PK, not null|
 |user_id|int| not null|
-|image_url|string|not null|
+|url|string|not null|
 |title|string||
 |description|string||
 
