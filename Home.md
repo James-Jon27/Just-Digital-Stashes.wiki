@@ -9,4 +9,7 @@ List of user stories for each feature and their respective acceptance criteria
 ## [Database Schema](https://github.com/James-Jon27/DJS/wiki/Database-Schema)
 Shema of our SQL database
 
+## [API Routes](https://github.com/James-Jon27/Just-Digital-Stashes/wiki/API-Routes)
+API Routes used to communicate with our backend
+
 # Check out the original site at [Pinterest](https://www.pinterest.com/)!!!
