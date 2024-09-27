@@ -15,7 +15,6 @@ JDS (Just Digital Stashes) is a dynamic social media platform designed to inspir
 ## 3. Comments
 - Users should be able to view all comments on a image
 - Users should be able to create new comments on a image
-- Users should be able to update their comments on a image
 - Users should be able to delete their comments on a image
 
 ## 4. Favorites
