@@ -36,15 +36,16 @@
 ### User Profile Page
 
 * As a logged in user clicking on my own profile I should be redirected to a page that shows:  
-  * My profile information includes:  
-    * My first and last name  
+  * My profile information includes:   
     * My username  
     * User Image  
   * My stashes:  
     * Should show all of stashes that I’ve created  
-      * Each stash should display and image from the board, its title, and how many images are on that board  
+      * Each stash should display its title 
       * Clicking on any stash should take me to that stashes page  
         * So that I can view all the images on that board
+  *My Images:
+    *Should show all posts that I've made
 
       
 
@@ -56,24 +57,20 @@
   * I should see the display of the title of the board, the owner of the board, and all the images found on the board  
   * I expect the stash to be in a grid like fashion and that clicking on any image should take me to that images page  
     * So that I can view any image on any stash on the website  
-* As a logged in user clicking on creating a new stash link should open a modal:  
-  * The modal should have a form with a name field, description field, and a create button  
+* As a logged in user clicking on creating a new stash link should open a page:  
+  * The page should have a form with a name field, description field, and a create button  
     * After filling out name and description fields for my stash I should be able to create a new stash  
       * Upon creating my stash I should be redirected to the my newly created stash page  
   * If I enter invalid data on this create stash form   
     * The website should tell me why the data is invalid and not allow me to create a new board until the data is correct  
 * As a logged in user if I wanted to update my stash  
   * I could navigate to the stash page and press the edit button  
-    * A modal would open where I would have the option of changing my name and description of the stash  
+    * A page would open where I would have the option of changing my name and description of the stash  
   * I could navigate to my profile page and choose a board to edit by pressing that boards edit button  
-    * A modal would open where I would have the option of changing my name and description of the stash  
+    * A page would open where I would have the option of changing my name and description of the stash  
   * If i enter invalid data when trying to update  
     * The website should tell me why the data is invalid and not allow me to submit the changes  
-* As a logged in user if I wanted to delete one of my stashes I would press the edit button either on my profile page or the stashes page  
-  * In the edit modal there would be an option near the bottom that said delete stash  
-    * If I press that button there should be a popup that makes me confirm whether I want to delete or not  
-      * If I were to press cancel then I would return to the edit window  
-      * If I were to press confirm then that board would be deleted and I would be navigated back to my user profile page
+* As a logged in user if I wanted to delete one of my stashes I would press the delete button on the stashes page  
 
 ### 
 
